@@ -1,0 +1,46 @@
+# Flask Web Application
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+
+# Google AI Services (MVP Focus)
+google-generativeai>=0.3.0  # Gemini Pro
+google-cloud-speech>=2.23.0  # Speech-to-Text
+google-cloud-vision>=3.4.5   # Vision AI
+
+# Video/Audio Processing
+opencv-python>=4.8.0
+ffmpeg-python>=0.2.0
+Pillow>=10.1.0
+
+# NLP and Text Processing
+spacy>=3.7.0
+transformers>=4.35.0
+torch>=2.1.0
+sentencepiece>=0.1.99
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Web Scraping (Reddit)
+praw>=7.7.1
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+instaloader>=4.11.0
+
+# Database
+# SQLite is built-in to Python
+
+# Utilities
+python-dotenv>=1.0.0
+python-dateutil>=2.8.2
+pydantic>=2.5.0
+validators>=0.22.0
+
+# Async/Queue Processing
+celery>=5.3.0
+redis>=5.0.0
+
+# API Integrations
+httpx>=0.25.0
+aiohttp>=3.9.0

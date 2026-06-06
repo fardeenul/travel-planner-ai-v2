@@ -1,0 +1,14 @@
+# Simple AI Travel Planner Dependencies
+# Lightweight setup with minimal dependencies
+
+# OpenAI SDK
+openai>=1.10.0
+
+# Web Framework
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# That's it! Keep it simple and lightweight
